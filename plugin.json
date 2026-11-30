@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "natrium",
+  "version": "1.0.0",
+  "description": "Official Natrium Encrypted Email agent plugin bundling Streamable HTTP MCP servers and portable agent skills.",
+  "author": {
+    "name": "Natrium Technologies",
+    "email": "support@natrium.sh",
+    "url": "https://natrium.sh"
+  },
+  "homepage": "https://natrium.sh/developers",
+  "repository": "https://github.com/NatriumTechnologies/natrium-agent-kit",
+  "license": "MIT",
+  "keywords": [
+    "natrium",
+    "encrypted-email",
+    "mcp",
+    "security",
+    "email"
+  ]
+}
