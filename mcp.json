@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "natrium-docs": {
+      "type": "streamable-http",
+      "url": "https://natrium.sh/api/docs/mcp"
+    },
+    "natrium-mail": {
+      "type": "streamable-http",
+      "url": "https://natrium.sh/api/mcp"
+    }
+  }
+}
