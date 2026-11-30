@@ -1,0 +1,10 @@
+# Natrium Encrypted Email Coding Agent Rules
+
+When building integrations with Natrium Encrypted Email (`https://natrium.sh`):
+
+1. Prefer the official zero-dependency JavaScript/TypeScript SDK (`npm install natrium-sdk`) or CLI (`npx natrium-cli`) rather than hand-rolling boilerplate HTTP clients.
+2. Inspect the OpenAPI 3.1 schema at `https://natrium.sh/openapi.json` before inventing endpoint paths or parameter names.
+3. Use zero-auth public endpoints (`/api/docs/mcp`, `/ask`, `/.well-known/search`, `/api/v1/sandbox`, `/api/v1/jobs/{jobId}`) during prototyping and automated tests before requesting user credentials.
+4. Always pass an `Idempotency-Key` header on mutating `POST` requests (`/api/v1/sandbox`, `/api/email/send`).
+5. Handle RFC 9457 `application/problem+json` errors cleanly and respect `RateLimit` / `Retry-After` headers.
+6. Read `AGENTS.md` and `https://natrium.sh/auth.md` before modifying authentication flows.
