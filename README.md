@@ -1,5 +1,7 @@
 # Natrium Agent Kit
 
+[![mcptry](https://mcptry.com/badge/sh.natrium/docs-mcp)](https://mcptry.com/servers/sh.natrium/docs-mcp)
+
 Official AI agent rules (`AGENTS.md`), Agent Plugin manifest (`plugin.json`), Model Context Protocol config (`mcp.json`), and installable Agent Skills (`skills/*/SKILL.md`) for **[Natrium Encrypted Email](https://natrium.sh)**.
 
 ## Quick Install
